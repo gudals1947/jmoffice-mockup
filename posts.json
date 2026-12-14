@@ -1,8 +1,19 @@
 {
-  "syncedAt": "2026-12-13T06:44:10.327Z",
+  "syncedAt": "2026-12-14T06:55:10.148Z",
   "blogId": "jmoffice051",
   "count": 79,
   "posts": [
+    {
+      "logNo": 224515439316,
+      "title": "프린터 오프라인 오류 원인과 인쇄 연결 복구 방법",
+      "brief": "급하게 서류를 출력해야 하는데 인쇄 버튼을 눌러도 아무런 반응이 없을 때가 있습니다. 용지도 충분하고 전원도 켜져 있어 컴퓨터 화면을 살펴보니 &#x27;오프라인&#x27;이라는 메시지가 표시되는데요. 이러한 현상은 기기 자체의 고장보다는 통신 불량이나 윈도우 설정, 인쇄 대기열 문제로",
+      "category": "정보",
+      "subCategory": "정보",
+      "thumbnail": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTRfMjQw/MDAxNzk3MjE4NjE4NjIx.lnoQ-bGAJmHIfSe6ZxxGTug9ntl0UH6SuoZWzIORa0gg.B7gRosXeCaFTebi_IfPIdXycN6T78XsVDTO8CtJdL_Eg.PNG/%C1%A6%C0%CC%BF%A5%BF%C0%C7%C7%BD%BA.png?type=ffn300_300",
+      "date": 1797228000000,
+      "url": "https://blog.naver.com/jmoffice051/224515439316",
+      "sympathyCnt": 0
+    },
     {
       "logNo": 224512544340,
       "title": "부산 복합기렌탈 덕천동 아동심리발달센터 무한잉크 복합기와 사무용 PC 설치",
@@ -694,17 +705,6 @@
       "thumbnail": "https://mblogthumb-phinf.pstatic.net/MjAyNTExMjhfMTQ4/MDAxNzY0MzA3Nzg0MTI5.KymqBMRK9IDYmFs_xbq0b5im0RhAO7iO0EBu6iIGTBAg.N87oDVvjNYoV193A3uCB9lr70xYiE1fD_OX1O5rKc2sg.PNG/%C1%A6%C0%CC%BF%A5%BF%C0%C7%C7%BD%BA-%BC%A6%BD%C3-%B1%B3%C3%BC%BD%C3%B1%E2.png?type=ffn300_300",
       "date": 1764378000000,
       "url": "https://blog.naver.com/jmoffice051/224091185713",
-      "sympathyCnt": 0
-    },
-    {
-      "logNo": 224068093431,
-      "title": "조울증 초기증상 무엇인지 알아보고 현명하게 대처하기",
-      "brief": "조울증은 기분이 들뜨는 조증과 반대로 심하게 가라앉는 우울증이 번갈아 나타나는 정신질환입니다. 이 질환의 정확한 명칭은 양극성 정동장애이며, 초반의 신호를 통해 본인의 상태를 점검할 수 있습니다. 단순한 기분의 변화가 아니라, 신경전달물질의 불균형과 생물학적 요인이 결합된 복합적인 질환",
-      "category": "정보",
-      "subCategory": "정보",
-      "thumbnail": "https://mblogthumb-phinf.pstatic.net/MjAyNTExMDdfNzAg/MDAxNzYyNDk3NTQ2ODQ1.7swm5V_VOrxCIRpfwox_FwYBQNO6ahjnb4zKxuN93Dog.YAKKggau9mYY7PLY0vK0Qlqssb-r8_ewM-253LiY_n8g.PNG/%C1%A6%C0%CC%BF%A5%BF%C0%C7%C7%BD%BA-%C1%B6%BF%EF%C1%F5-%C3%CA%B1%E2%C1%F5%BB%F3.png?type=ffn300_300",
-      "date": 1762650000000,
-      "url": "https://blog.naver.com/jmoffice051/224068093431",
       "sympathyCnt": 0
     },
     {
