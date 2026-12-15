@@ -1,8 +1,19 @@
 {
-  "syncedAt": "2026-12-14T06:55:10.148Z",
+  "syncedAt": "2026-12-15T13:09:33.471Z",
   "blogId": "jmoffice051",
   "count": 79,
   "posts": [
+    {
+      "logNo": 224517106055,
+      "title": "노트북 배터리 수명 늘리는 법 매일 충전하는 습관부터 바꿔보세요",
+      "brief": "처음 노트북을 구매했을 때는 충전기 없이도 몇 시간씩 사용할 수 있었지만, 시간이 지나면서 전원 어댑터를 챙기지 않으면 외출하기 불편해지는 경우가 있습니다. 소모품의 특성상 성능이 저하되는 것은 자연스러운 현상이지만 평소 충전 습관과 사용 환경에 따라 노화 속도에는 차이가 생길 수 있는",
+      "category": "정보",
+      "subCategory": "정보",
+      "thumbnail": "https://mblogthumb-phinf.pstatic.net/MjAyNjEyMTVfMTk4/MDAxNzk3MzE1NDI2NjQw.XDdgHfXudlQjEUsdKX6s3hIXzBfhewO1mi9AyS_eGpsg.RKo6hijwfM2DpnTnYSd55Nfh8rzI5_XTNIHz5uBAzjgg.PNG/%C1%A6%C0%CC%BF%A5%BF%C0%C7%C7%BD%BA.png?type=ffn300_300",
+      "date": 1797318600000,
+      "url": "https://blog.naver.com/jmoffice051/224517106055",
+      "sympathyCnt": 0
+    },
     {
       "logNo": 224515439316,
       "title": "프린터 오프라인 오류 원인과 인쇄 연결 복구 방법",
@@ -695,17 +706,6 @@
       "date": 1764464400000,
       "url": "https://blog.naver.com/jmoffice051/224091189491",
       "sympathyCnt": 1
-    },
-    {
-      "logNo": 224091185713,
-      "title": "샷시 교체시기 직접 확인하는 자가 진단법",
-      "brief": "집을 오래 살다 보면 가장 먼저 노후 티가 나는 부분이 바로 샷시(창호) 입니다. 샷시는 외부 환경과 실내를 가장 먼저 맞닿아 있는 요소이기 때문에 단열, 방음, 결로 방지 등 주거의 기본 성능을 크게 좌우합니다. 하지만 많은 분들이 언제 교체해야 하는지, 어떤 기준으로 상태를 점검해야",
-      "category": "정보",
-      "subCategory": "정보",
-      "thumbnail": "https://mblogthumb-phinf.pstatic.net/MjAyNTExMjhfMTQ4/MDAxNzY0MzA3Nzg0MTI5.KymqBMRK9IDYmFs_xbq0b5im0RhAO7iO0EBu6iIGTBAg.N87oDVvjNYoV193A3uCB9lr70xYiE1fD_OX1O5rKc2sg.PNG/%C1%A6%C0%CC%BF%A5%BF%C0%C7%C7%BD%BA-%BC%A6%BD%C3-%B1%B3%C3%BC%BD%C3%B1%E2.png?type=ffn300_300",
-      "date": 1764378000000,
-      "url": "https://blog.naver.com/jmoffice051/224091185713",
-      "sympathyCnt": 0
     },
     {
       "logNo": 223361507244,
